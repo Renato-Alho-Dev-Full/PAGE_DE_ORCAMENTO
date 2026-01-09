@@ -20,6 +20,7 @@
     *{box-sizing:border-box}
     html,body{height:100%}
     body{
+      
       margin:0;
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
       background: radial-gradient(1200px 800px at 20% 10%, rgba(55,255,154,.12), transparent 55%),
@@ -62,11 +63,11 @@
     }
 
     header{
-      display:flex;
-    
+      flex-direction: column;
+      text-align: center;
       align-items:center;
+      gap: 16px;
       justify-content:space-between;
-      gap:14px;
       padding:14px 16px;
       border:1px solid var(--line);
       border-radius: var(--radius2);
@@ -75,6 +76,7 @@
       box-shadow: var(--shadow);
     }
 
+    
     .brand{
       display:flex;
       align-items:center;
@@ -105,7 +107,7 @@
     .chipRow{
       display:flex;
       flex-wrap:wrap;
-      gap:10px;
+      gap: 5px;
       justify-content:flex-end;
     }
     .chip{
@@ -121,6 +123,7 @@
       white-space:nowrap;
     }
     .chip b{
+      display: flex;
       color:var(--text);
       font-weight:700;
     }
@@ -394,6 +397,8 @@
     }
   
     footer{
+      display: flex;
+      justify-content: center;
       text-align: center;
       margin-top: 40px;
       padding: 40px;
